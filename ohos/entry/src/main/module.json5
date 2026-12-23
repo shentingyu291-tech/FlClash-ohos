@@ -140,16 +140,8 @@
           "when": "inuse"
         }
       },
-      {
-        "name": "ohos.permission.READ_PASTEBOARD",
-        "reason": "$string:permission_reason_read_pasteboard",
-        "usedScene": {
-          "abilities": [
-            "EntryAbility"
-          ],
-          "when": "inuse"
-        }
-      },
+    
+      
       {
         "name": "ohos.permission.DETECT_GESTURE",
         "reason": "$string:permission_reason_detect_gesture_reason",
