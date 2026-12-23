@@ -104,10 +104,8 @@
         "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
         "reason": "$string:permission_reason_keep_background_running"
       },
-      {
-        "name": "ohos.permission.KEEP_BACKGROUND_RUNNING_SYSTEM",
-        "reason": "$string:permission_reason_keep_background_running_system"
-      },
+      
+      
       {
         "name": "ohos.permission.USE_FRAUD_APP_PICKER",
         "reason": "$string:permission_reason_use_fraud_app_picker"
